@@ -1,0 +1,20 @@
+Figma File: OcR4dnk9vAetMFlVt4OLL2 (Water-Traders)
+Page: Wireframe (id: 237:2106)
+
+Seller Flow Screens — created on Wireframe page
+================================================
+
+Row 5 — Seller Creation Flow (y: 8700)
+  Screen 21  Seller / 21 Stripe Connect Onboarding           x: 0
+  Screen 22  Seller / 22 Create Listing — Listing Details    x: 1540
+  Screen 23  Seller / 23 Create Listing — Payment Card       x: 3080
+  Screen 24  Seller / 24 Create Listing — Preview & Submit   x: 4620
+  Screen 25  Seller / 25 Listing Submitted — Pending Verification  x: 6160
+
+Row 6 — Seller Management & Post-Sale (y: 11200)
+  Screen 26  Seller / 26 My Listings                         x: 0
+  Screen 27  Seller / 27 Listing Detail — Seller View        x: 1540
+  Screen 28  Seller / 28 Listing Under Contract              x: 3080
+  Screen 29  Seller / 29 Payout & Earnings                   x: 4620
+
+Scope reference: CLAUDE.md (PR #1) — Sections 3.1, 3.2, 3.3, 3.6, 3.7

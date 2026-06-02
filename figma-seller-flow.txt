@@ -10,6 +10,11 @@ Row 5 — Seller Creation Flow (y: 8700)
   Screen 23  Seller / 23 Create Listing — Payment Card       x: 3080
   Screen 24  Seller / 24 Create Listing — Preview & Submit   x: 4620
   Screen 25  Seller / 25 Listing Submitted — Pending Verification  x: 6160
+  Screen 22b Seller / 22b Create Listing — Documentation (Revised)  x: 7700
+             Two-section layout: (1) optional district statement upload,
+             (2) required DocuSign authorization card with "Send DocuSign →" button.
+             Stepper: Listing Details ✓ → Documentation (active) → Preview & Submit.
+             Continue button disabled until DocuSign is signed. James Mathisrud spec change.
 
 Row 6 — Seller Management & Post-Sale (y: 11200)
   Screen 26  Seller / 26 My Listings                         x: 0

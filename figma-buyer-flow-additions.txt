@@ -92,3 +92,22 @@ Priority 10 — Edge Cases (EC-01 to EC-04) [x: 115287+1540]
 Total: 63 screens added
 Design system: Rubik font, #0c4333 teal bg, #ffed10 yellow CTAs, #41aa4b green active, 0.25px card borders
 Scope reference: CLAUDE.md (PR #1) — Sections 2, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.9, 3.12
+
+James Mathisrud Workflow Feedback — 4 additional screens (Web App page, y=4184)
+=================================================================================
+  BCA-01  Marketplace / Place Bid — Card Authorization          x: 122987
+  BCA-02  Marketplace / Buy Now — Card Authorization            x: 124527
+  SCC-01  Seller / Create Listing — Add Card (Step 3 of 4)     x: 126067
+  MBS-01  My Bids / Pending Signature                           x: 127607
+
+BCA-01/02: Modal overlays on marketplace background. Shows saved card (Visa ••••4821),
+           amber authorization notice box, required checkbox, and "Authorize & Place Bid" /
+           "Authorize & Commit to Buy Now" yellow CTA.
+SCC-01:    New Step 3 of 4 in Create Listing flow (Listing Details → Documentation →
+           Add Card → Preview & Submit). Stripe card form + cancellation fee notice ($500)
+           + authorization checkbox + "Save Card & Continue" yellow CTA.
+MBS-01:    My Bids with "Pending Signature" tab active (blue/indigo pill badge).
+           Row shows doc progress (You: ⏳ Pending · Seller: Awaiting you first),
+           "Open DocuSign" yellow button + "Resend Email" outline button.
+           Info banner: "3 documents ready — Legal Agreement, District Transfer Form,
+           Agent Authorization Form. Once both parties sign, transfer submitted to district."

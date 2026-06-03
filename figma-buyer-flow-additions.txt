@@ -121,3 +121,33 @@ BCA-03:    Variant of BCA-01 for buyers with NO card on file. Modal shows full S
            badge + amber "Bid deposit notice" box ($500 if escrow not funded in 48h) +
            required authorization checkbox + "Save Card & Place Bid" yellow CTA.
            Fine print: "Card saved securely via Stripe, only charged if escrow not funded."
+
+Onboarding CC Setup Screens — Buyer & Seller (Web App page, y=4184)
+====================================================================
+  OB-CC-01  Onboarding / Bid Deposit Card Setup                  x: 130687
+  OB-CC-02  Onboarding / Bid Deposit Card Saved                  x: 132227
+  OB-CC-03  Seller Onboarding / Cancellation Card Setup          x: 133767
+  OB-CC-04  Seller Onboarding / Cancellation Card Saved          x: 135307
+
+OB-CC-01:  Buyer onboarding step 4 of 4. Left sidebar progress stepper (Verify Email ✓,
+           Verify Phone ✓, Add District Account ✓, Set Up Bid Deposit Card → active yellow).
+           Main content: full Stripe card form (number, expiry, CVC, name on card) +
+           "Secured by Stripe · Card never stored by WaterTrader" badge + amber fee notice
+           ("$500 charged only if you win and fail to fund escrow within 48h") +
+           authorization checkbox + "Save Card & Continue →" yellow CTA + "Skip for now" link.
+
+OB-CC-02:  Buyer onboarding success state. All sidebar steps green with checkmarks.
+           Green circle ✓ icon. "Bid Deposit Card Saved!" heading. Card summary row:
+           "Visa ••••4821 · Bid deposit card · Managed via Stripe · ✓ Saved".
+           What happens next bullet list. "Go to Dashboard →" (yellow) + "Browse Marketplace" (outline).
+
+OB-CC-03:  Seller onboarding step 3 of 3. Sidebar: Verify Identity (KYC) ✓,
+           Link Bank Account (Stripe) ✓, Set Up Cancellation Card → active yellow.
+           Same Stripe card form + amber "Cancellation fee notice" ($500 if listing
+           cancelled after submission, not charged for drafts or district rejections) +
+           authorization checkbox + "Save Card & Continue →" yellow CTA.
+
+OB-CC-04:  Seller onboarding success state. All sidebar steps green. Green circle ✓ icon.
+           "Seller Setup Complete!" heading. Card shown as "Cancellation fee card · Managed
+           via Stripe". What you can do now bullet list. "Create Your First Listing →"
+           (yellow) + "Go to Dashboard" (outline).

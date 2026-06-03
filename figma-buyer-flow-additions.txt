@@ -111,3 +111,13 @@ MBS-01:    My Bids with "Pending Signature" tab active (blue/indigo pill badge).
            "Open DocuSign" yellow button + "Resend Email" outline button.
            Info banner: "3 documents ready — Legal Agreement, District Transfer Form,
            Agent Authorization Form. Once both parties sign, transfer submitted to district."
+
+James Mathisrud Follow-Up — 1 additional screen (Web App page, y=4184)
+========================================================================
+  BCA-03  Marketplace / Place Bid — Add Card First               x: 129147
+
+BCA-03:    Variant of BCA-01 for buyers with NO card on file. Modal shows full Stripe
+           card entry form (card number, expiry, CVC, name on card) + "Secured by Stripe"
+           badge + amber "Bid deposit notice" box ($500 if escrow not funded in 48h) +
+           required authorization checkbox + "Save Card & Place Bid" yellow CTA.
+           Fine print: "Card saved securely via Stripe, only charged if escrow not funded."
